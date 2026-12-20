@@ -1,25 +1,18 @@
-# 🎈 Blank app template
+# 🎈 Blank App (Streamlit)
 
-A simple Streamlit app template for you to modify!
+Aplicativo web construído com **Streamlit** a partir do template [`blank-app-template`](https://github.com/streamlit/blank-app-template).
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+- **App publicado:** [blank-app-4mbuuvue0pw.streamlit.app](https://blank-app-4mbuuvue0pw.streamlit.app/)
+- **Autora:** [Maristela Aparecida Costa](https://github.com/Maristelacosta-jpg)
+- **Licença:** Apache-2.0
 
-### How to run it on your own machine
+## O que este app faz
 
-Prerequisite: install `uv` if you don't already have it.
+> Atualize esta seção com o objetivo real do seu `streamlit_app.py` (o último commit `8d9075d` atualizou o arquivo).
 
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+## Como executar localmente
 
-1. Sync the dependencies
+Pré-requisito: tenha o [`uv`](https://docs.astral.sh/uv/) instalado.
 
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+```bash
+curl -LsSf [https://astral.sh/uv/install.sh](https://astral.sh/uv/install.sh) | sh
